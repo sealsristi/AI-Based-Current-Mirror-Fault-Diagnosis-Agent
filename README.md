@@ -452,6 +452,10 @@ current-mirror-ai-agent/
 
 ---
 
+## Team
+- **Debjit Biswas** - [@DebjitXD](https://github.com/DebjitXD)
+- **Sristi Seal** - [@sealsristi](https://github.com/sealsristi)
+
 <div align="center">
 
 **Built for learning analog electronics, one fault at a time.** ⚡
